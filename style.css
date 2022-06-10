@@ -565,7 +565,7 @@ footer {
   .about-me {
     display: flex;
     justify-content: center;
-    margin-bottom: 1rem;
+    margin: 1rem;
   }
   .about-me div::before,
   .left h1 {
