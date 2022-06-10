@@ -13,7 +13,7 @@ navLinks.addEventListener("click", function (e) {
   var rect = element.getBoundingClientRect().top;
   console.log(rect);
   console.log("Navbar Height", navHeight);
-  window.scrollTo(rect + navHeight + navHeight, 0);
+  // window.scrollTo(rect + navHeight + navHeight, 0);
   //Remove active class
   if (clicked) {
     navLink.forEach(function (t) {
