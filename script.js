@@ -69,7 +69,7 @@ const jobs = [
       "Creating and maintaining an internal team performance dashboard",
       "Working with agile methodologies practices including Agile, Scrum using tools such as JIRA and Confluence",
       "Maintained high discipline and norm adherence, coordinated with superiors of Quality teams, and provided innovative suggestions to improve operational functioning of the internal team",
-      "Part of DEO Developer Community from January 2021",
+      "Part of DEO Developer Community from September 2021",
       "Created highly responsive user interfaces ensuring best experience on various screen sizes",
       "Maintained Validations using Java based Code",
     ],
